@@ -11,12 +11,14 @@
    "id": "ckauWewsqJk",
    "title": "Salesforce Developers: 100+ Agent Skills in Winter '27",
    "type": "short",
+   "seconds": 35,
    "published": "2026-12-26T14:00:06Z"
   },
   {
    "id": "aSpOsfoLMa4",
    "title": "Salesforce Admins: SOAP login() Now Needs Use Any API Auth",
    "type": "short",
+   "seconds": 36,
    "published": "2026-12-25T14:00:19Z"
   },
   {
@@ -30,6 +32,7 @@
    "id": "AFfNWmlz7Ps",
    "title": "Salesforce Developers: Instance URLs Get HTTP 400 in API Calls",
    "type": "short",
+   "seconds": 36,
    "published": "2026-12-24T14:00:23Z"
   },
   {
