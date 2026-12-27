@@ -1,0 +1,64 @@
+{
+ "videos": [
+  {
+   "id": "Pt1Rl8BOcuQ",
+   "title": "Salesforce Spring ’27 | Top 29 Flow Features You Must Know | Live Demo & Examples",
+   "type": "long",
+   "seconds": 1797,
+   "published": "2026-12-27T03:00:09Z"
+  },
+  {
+   "id": "ckauWewsqJk",
+   "title": "Salesforce Developers: 100+ Agent Skills in Winter '27",
+   "type": "short",
+   "published": "2026-12-26T14:00:06Z"
+  },
+  {
+   "id": "aSpOsfoLMa4",
+   "title": "Salesforce Admins: SOAP login() Now Needs Use Any API Auth",
+   "type": "short",
+   "published": "2026-12-25T14:00:19Z"
+  },
+  {
+   "id": "hrVZ5yL36oU",
+   "title": "Pick From 10 Approvals on One Record Page (Winter '27)",
+   "type": "long",
+   "seconds": 914,
+   "published": "2026-12-25T14:00:06Z"
+  },
+  {
+   "id": "AFfNWmlz7Ps",
+   "title": "Salesforce Developers: Instance URLs Get HTTP 400 in API Calls",
+   "type": "short",
+   "published": "2026-12-24T14:00:23Z"
+  },
+  {
+   "id": "bwZZ0s-GnGE",
+   "title": "Stop Hardcoding API Versions: Use /latest in REST",
+   "type": "long",
+   "seconds": 484,
+   "published": "2026-12-23T14:00:10Z"
+  },
+  {
+   "id": "XzrD-_Les1M",
+   "title": "SOQL Compare Two Fields with FORMULA() in WHERE (Winter '27)",
+   "type": "long",
+   "seconds": 630,
+   "published": "2026-12-21T14:00:09Z"
+  },
+  {
+   "id": "3zDTb5LJHTU",
+   "title": "Deploy Faster: Run Only the Apex Tests That Matter",
+   "type": "long",
+   "seconds": 607,
+   "published": "2026-12-19T14:00:06Z"
+  },
+  {
+   "id": "Y1QC9616s0Y",
+   "title": "LWC: External Is GA! Use Any Third-Party Web Component Without iframes",
+   "type": "long",
+   "seconds": 560,
+   "published": "2026-12-17T14:00:08Z"
+  }
+ ]
+}
