@@ -1,6 +1,20 @@
 {
  "videos": [
   {
+   "id": "DCgj4q7bB7A",
+   "title": "Salesforce Developers: Adaptive Language Is Ignored on Voice",
+   "type": "short",
+   "seconds": 36,
+   "published": "2026-12-29T14:00:33Z"
+  },
+  {
+   "id": "5yQ8TN2VUoc",
+   "title": "Salesforce Developers: Call AI Models in Data 360 Python",
+   "type": "long",
+   "seconds": 862,
+   "published": "2026-12-29T14:00:08Z"
+  },
+  {
    "id": "mKG95uwqH4E",
    "title": "Salesforce Developers: Apex Map Keys Are Case-Sensitive",
    "type": "short",
@@ -29,13 +43,6 @@
    "published": "2026-12-27T03:00:09Z"
   },
   {
-   "id": "ckauWewsqJk",
-   "title": "Salesforce Developers: 100+ Agent Skills in Winter '27",
-   "type": "short",
-   "seconds": 35,
-   "published": "2026-12-26T14:00:06Z"
-  },
-  {
    "id": "hrVZ5yL36oU",
    "title": "Pick From 10 Approvals on One Record Page (Winter '27)",
    "type": "long",
@@ -55,13 +62,6 @@
    "type": "long",
    "seconds": 630,
    "published": "2026-12-21T14:00:09Z"
-  },
-  {
-   "id": "3zDTb5LJHTU",
-   "title": "Deploy Faster: Run Only the Apex Tests That Matter",
-   "type": "long",
-   "seconds": 607,
-   "published": "2026-12-19T14:00:06Z"
   }
  ]
 }
