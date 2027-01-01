@@ -1,6 +1,20 @@
 {
  "videos": [
   {
+   "id": "wasfZiBQpbg",
+   "title": "Salesforce Spring ’27 | Top New Features for LWC | Real Examples in Web Console",
+   "type": "long",
+   "seconds": 890,
+   "published": "2027-01-01T14:00:11Z"
+  },
+  {
+   "id": "9o1SKa5j4GY",
+   "title": "Salesforce Developers: Batch Apex Gets Elastic Limits (Beta)",
+   "type": "short",
+   "seconds": 34,
+   "published": "2027-01-01T14:00:06Z"
+  },
+  {
    "id": "z9irlwo5WVA",
    "title": "SOAP login() Is Retiring in Summer '27: Fix Your Integration",
    "type": "long",
@@ -29,13 +43,6 @@
    "published": "2026-12-30T14:00:06Z"
   },
   {
-   "id": "DCgj4q7bB7A",
-   "title": "Salesforce Developers: Adaptive Language Is Ignored on Voice",
-   "type": "short",
-   "seconds": 36,
-   "published": "2026-12-29T14:00:33Z"
-  },
-  {
    "id": "5yQ8TN2VUoc",
    "title": "Salesforce Developers: Call AI Models in Data 360 Python",
    "type": "long",
@@ -55,13 +62,6 @@
    "type": "long",
    "seconds": 1797,
    "published": "2026-12-27T03:00:09Z"
-  },
-  {
-   "id": "hrVZ5yL36oU",
-   "title": "Pick From 10 Approvals on One Record Page (Winter '27)",
-   "type": "long",
-   "seconds": 914,
-   "published": "2026-12-25T14:00:06Z"
   }
  ]
 }
